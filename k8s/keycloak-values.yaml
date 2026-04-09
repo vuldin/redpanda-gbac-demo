@@ -1,0 +1,14 @@
+auth:
+  adminUser: admin
+  adminPassword: admin
+
+service:
+  type: LoadBalancer
+
+postgresql:
+  enabled: true
+  auth:
+    postgresPassword: postgres
+    password: keycloak
+
+proxy: edge
